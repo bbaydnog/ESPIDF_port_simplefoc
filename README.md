@@ -1,0 +1,2 @@
+# port_simplefoc_example
+ESP32S3开发板基于ESPIDFv5.2.2移植simplefoc库进行电机控制
