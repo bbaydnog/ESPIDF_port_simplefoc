@@ -76,3 +76,12 @@ Desktop.ini
 *.workspace # General workspace files, can be from various tools
 *.suo       # Visual Studio Solution User Options
 *.sln.docstates # Visual Studio
+
+# ESP-IDF build script wrapper
+run_idf.py
+
+# Build logs
+build_log.txt
+
+# Claude Code
+.claude/
